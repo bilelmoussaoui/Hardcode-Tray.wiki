@@ -1,4 +1,12 @@
 ## Welcome to the Hardcode-Tray wiki!
+
+***
+
+### Supported applications
+We now support : My-Weather-Indicator,Pushbullet-indicator, Touchpad-indicator,Variety, Grive-tools, Viber, Telegram, Radiotray, yd-tools, Pomodoro-indicator
+
+If you use an other applications and it's not supported yet? [Report an issue](https://github.com/bil-elmoussaoui/Hardcode-Tray/issues)
+
 ### You're a designer and you want to support Hardcode-Tray
 1. Create a new folder "extra" in your theme folder
 2. Create a subfolder for each application that you want to support
