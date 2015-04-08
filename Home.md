@@ -1,0 +1,6 @@
+## Welcome to the Hardcode-Tray wiki!
+### You're a designer and you want to support Hardcode-Tray
+1. Create a new folder "extra" in your theme folder
+2. Create a subfolder for each application that you want to support
+3. Add the tray icons that you want to be add automagically
+4. Send me a message to add your icon theme in the supported themes list.
