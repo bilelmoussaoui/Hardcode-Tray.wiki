@@ -1,4 +1,4 @@
-There's a list of the supported applications 
+There's a list of the supported applications. If you use an other applications and it's not supported yet? [Report an issue](https://github.com/bil-elmoussaoui/Hardcode-Tray/issues)
 
 * Bitcoin
 * Calendar Indicator
