@@ -1,0 +1,41 @@
+There's a list of the supported applications 
+
+* Bitcoin
+* Calendar Indicator
+* Catch Indicator
+* Chromium
+* Clementine
+* Cryptfolder Indicator
+* Dropbox
+* Flarget
+* Google Chrome
+* Google Music Manager
+* Google Tasks Indicator
+* Grive Tools
+* Hangouts (Chrome extension)
+* Hangouts (Chromium extension)
+* HP Printer
+* Ibus Anthy
+* Ibus Mozc
+* Keepassx
+* Megasync
+* Mumble
+* My Weather Indicator
+* OwnCloud
+* Pomodoro Indicator
+* Prime Indicator
+* Pushbullet Indicator
+* RadioTray
+* ScreenCloud
+* Seafile
+* Skype
+* Spotify
+* Telegram
+* Tomahawk
+* Touchpad Indicator
+* Twitch Indicator
+* Variety
+* WizNote
+* Xkbmod Indicator
+* yd-tools
+* Youtube Indicator
