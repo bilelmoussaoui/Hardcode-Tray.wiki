@@ -1,5 +1,7 @@
 The script detects your current theme, and the right icon size for the indicator icons by detecting the current Desktop environment. The script will read the database file and get the right symbolic icons and fix all your hardcoded icons.  
 
+The only theme that covers almost every indicator theme that we support is Numix, we suggest you to give it a try.
+
 ### Why installing `python3-cairosvg` 
 We use that to convert `svg` icons to `png` in case your theme has `svg` icons.
 
