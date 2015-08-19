@@ -1,4 +1,4 @@
-The script detects your current icon theme, and the right icon size for the indicator icons by detecting the current Desktop environment. The script reads the database file and gets the right symbolic icons and fixes all your hardcoded icons.  
+The script detects your current icon theme, and the right icon size for the indicator icons by detecting the current Desktop environment. The script reads the database file gets the correct theme icons and fixes your hardcoded icons.  
 
 The only theme that covers almost every indicator that we support is Numix (right now), we suggest to give it a try.
 
