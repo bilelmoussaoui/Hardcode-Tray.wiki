@@ -1,7 +1,7 @@
 #Easiest way: Report an issue
 You see an unthemed icon in your tray? Just open an issue report and let us know which app causes problems
 
-#If you want to code a bit: Create an pull-request
+#If you know how to code and use github: Create a pull-request
 ## First step: Modify the database file
 We use a `csv` database file that contains: The application name, the application database file, the application path, and the Sni-Qt prefix
 * The application name; is shown to the user whenever an icon is modified 
