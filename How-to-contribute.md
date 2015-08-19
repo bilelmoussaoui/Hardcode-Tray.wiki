@@ -19,3 +19,7 @@ Each application folder in `/tmp` has a name like `sni-qt_x-y-z` the y,z changes
 If the database file has a different name than `x`, the Sni-Qt prefix should have x as a value. Otherwise, you can keep it empty. 
 PS: you can only use png icons.
 The database file in this case must contains; the icon name, the symbolic icon name, and the Qt script name. The qt script name is stored in `/database/scripts/` and used to convert svg icons to png and copy them to the right folder name in `$HOME/.local/share/sni-qt/icons/`.Example : `a7645681bdc53a4f4e8080546ccbb93d.png, bitcoin-indicator, qt-tray`
+## 3.  Special application
+Some applications like Spotify,Google chrome or Chromium has icons hardcoded in a zip folder or a binary file. You can fix those icons by creating a script that will handle the pack,copy,unpack part. You can take a look at Spotify script to have an idea how that works. The script must be a bash file.
+The database file in this case must contains the icon name, the symbolic icon name, the script name, and the zip/binary file.
+For example : `spotify-linux-512.png, spotify-indicator, spotify, resources.zip`
