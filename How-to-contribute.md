@@ -23,3 +23,6 @@ The database file in this case must contains; the icon name, the symbolic icon n
 Some applications like Spotify,Google chrome or Chromium has icons hardcoded in a zip folder or a binary file. You can fix those icons by creating a script that will handle the pack,copy,unpack part. You can take a look at Spotify script to have an idea how that works. The script must be a bash file.
 The database file in this case must contains the icon name, the symbolic icon name, the script name, and the zip/binary file.
 For example : `spotify-linux-512.png, spotify-indicator, spotify, resources.zip`
+
+#Latest step: Create a pull request
+If you don't know how to use git, you can open a new issue with the right information as mentioned in the first and the second step and we will do the rest in your place.
