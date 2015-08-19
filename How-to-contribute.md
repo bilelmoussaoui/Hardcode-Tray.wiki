@@ -3,7 +3,7 @@ We use a `csv` database file that contains: The application name, the applicatio
 * The application name; is shown to the user when any icon is modified 
 * The application database file; contains the icons names and the symbolic links names too.
 * The application path; for normal hardcoded applications this must be the path to the hardcoded icons. If it's a Qt application this can be a file/folder to verify if the application is installed
-* Sni-qt Prefix; See [Qt Applications]()
+* Sni-qt Prefix; See [Qt Applications](https://github.com/bil-elmoussaoui/Hardcode-Tray/wiki/How-to-contribute#second-step-create-the-application-database-file)
 
 ## Second step: Create the application database file 
 The database file must have the same name as the one added in the script database file. This file has the format of a csv file but does not have any extensions to avoid bad looking in Github as we don't respect line/columns numbers in some files.
