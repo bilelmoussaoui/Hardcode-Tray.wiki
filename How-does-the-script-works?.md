@@ -17,7 +17,8 @@ Qt indicators are impossible to theme without using this patched version. As the
 ### Who maintains the PPA of the patched version of `sni-qt`
 [Stefan Ric](https://github.com/cybre), a guy from elementaryPlus 
 
-### How to support an application in my theme
+### How to support an application in your theme
 Open the application file in `database/applicationame`. 
 If the application does have a symbolic icon name. Which means that you will only find more than one column per line, you should add the icons in the application path that you will find in `db.csv` with the symbolic icon name to your theme. The symbolic icons names are always in the second column in the database file.
 If not, your icons must have the same icon name as the icons names.
+Please follow [freedesktop.org standards](http://standards.freedesktop.org/icon-theme-spec/icon-theme-spec-latest.html)
