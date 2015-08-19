@@ -9,11 +9,13 @@ We use a `csv` database file that contains: The application name, the applicatio
 The database file must have the same name as the one added in the script database file. This file has the format of a csv file but does not have any extensions to avoid bad looking in Github as we don't respect line/columns numbers in some files.
 
 1. Normal hardcoded applications
-For this type of hardcoded applications, the file have to contains two columns. The icon name in the hardcoded path, and the symbolic icon name. The symbolic icon name does not need to have the extension 
+For this type of hardcoded applications, the file have to contains two columns. The icon name in the hardcoded path, and the symbolic icon name. The symbolic icon name does not need to have the extension
+
 Example : `available_19.png, hangouts-available`
 
 2. Qt applications
 Qt applications uses `/tmp` folder to store the icons, the icons are automatically removed once the application is closed which makes changing those icons impossible as the folders have a different name whenever you restart the application. That's why we use the patched version of `sni-qt`, this patched version allows us to store the icons that are in `/tmp` in `$HOME/.local/share/sni-qt/icons`. Each application folder in `/tmp` has a name like that `sni-qt_x-y-z` the y,z changes whenever you restart the application, the x is the folder name that we need to create in `$HOME/.local/share/sni-qt/icons`. Inside this folder `/tmp/sni-qt_x-y-z/icons/hicolor/24x24/apps` you will find the icons. Each icon has a name like that `x-w-icon_name.png` the x is the same as in the folder name, the w changes whenever the application restarts and the icon_name is the icon that you should add in `$HOME/.local/share/icons/x/icon_name.png`
 PS: you can only use png icons.
 The database file in this case must contains; the icon name, the symbolic icon name, and the Qt script name. The qt script name is stored in `/database/scripts/` and used to convert svg icons to png and copy them to the right folder name in `$HOME/.local/share/sni-qt/icons/`
+
 Example : `a7645681bdc53a4f4e8080546ccbb93d.png, bitcoin-indicator, qt-tray`
