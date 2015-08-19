@@ -12,7 +12,7 @@ Almost all the application icons are stored in `/usr` or `/opt` that's why we ne
 We use `sudo -E` to preserve environment variables, to detect your Desktop environment. 
 
 ### Why installing a patched version of `sni-qt` 
-Qt indicators are impossible to theme without using this patched version. As the icons are stored by default in `/tmp` the icons are removed automatically whenever you close the application/restart the system. Using this patched version makes it possible by changing the path to `$HOME/.local/share/sni-qt/icons`
+Qt indicators are impossible to theme without using this patched version. As the icons are stored by default in `/tmp`, they are removed automatically whenever you close the application or restart the system. Using this patched version makes it possible by changing the icon path to `$HOME/.local/share/sni-qt/icons`
 
 ### Who maintains the PPA of the patched version of `sni-qt`
 [Stefan Ric](https://github.com/cybre), a guy from elementaryPlus 
