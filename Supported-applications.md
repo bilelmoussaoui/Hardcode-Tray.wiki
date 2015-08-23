@@ -4,6 +4,7 @@ There's a complete list of the supported applications. If you use an other appli
 * Calendar Indicator
 * Catch Indicator
 * Chromium
+* China Weather indicator
 * Clementine
 * Cryptfolder Indicator
 * Dropbox
