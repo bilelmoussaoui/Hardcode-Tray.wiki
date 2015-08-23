@@ -18,6 +18,7 @@ There's a complete list of the supported applications. If you use an other appli
 * HP Printer
 * Ibus Anthy
 * Ibus Mozc
+* Indicator Weather
 * Keepassx
 * Megasync
 * Mumble
