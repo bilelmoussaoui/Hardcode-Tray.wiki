@@ -15,6 +15,7 @@ There's a complete list of the supported applications. If you use an other appli
 * Grive Tools
 * Hangouts (Chrome extension)
 * Hangouts (Chromium extension)
+* Hexchat
 * HP Printer
 * Ibus Anthy
 * Ibus Mozc
