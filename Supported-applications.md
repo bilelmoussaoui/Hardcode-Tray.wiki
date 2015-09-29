@@ -43,3 +43,5 @@ There's a complete list of the supported applications. If you use an other appli
 * yd-tools
 * Youtube Indicator
 * Workrave
+
+You can fix [Viber](https://www.viber.com/) using [Viberwrapper-indicator](https://github.com/karas84/viberwrapper-indicator)
