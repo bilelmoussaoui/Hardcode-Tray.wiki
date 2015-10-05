@@ -31,6 +31,7 @@ There's a complete list of the supported applications. If you use an other appli
 * RadioTray
 * ScreenCloud
 * Seafile
+* Sflphone
 * Skype
 * Spotify
 * Telegram
