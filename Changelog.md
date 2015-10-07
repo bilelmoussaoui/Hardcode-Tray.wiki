@@ -1,3 +1,8 @@
+### V2.1
+* Add Sflphone support
+* Add Clementine missing icons
+* Fix Google Chrome issue
+
 ### V2.0
 * Fix Google Chrome/Chromium issue
 * Add Hexchat support 
