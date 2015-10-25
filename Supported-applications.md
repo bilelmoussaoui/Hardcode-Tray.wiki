@@ -13,8 +13,6 @@ There's a complete list of the supported applications. If you use an other appli
 * Google Music Manager
 * Google Tasks Indicator
 * Grive Tools
-* Hangouts (Chrome extension)
-* Hangouts (Chromium extension)
 * Hexchat
 * HP Printer
 * Ibus Anthy
