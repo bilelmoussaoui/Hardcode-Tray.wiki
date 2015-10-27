@@ -9,7 +9,8 @@ If you're using an other distro, the best way to install the patched version of 
 ### How to install
 
 1. Install `bzr` 
-2. Clone the branch `bzr branch lp:~cybre/elementary+/sni-qt-patched && cd ./sni-qt-patched`
+2. Clone the branch `bzr branch lp:~cybre/elementary+/sni-qt-patched`
+3. Use terminal to go the cloned directory `cd ./sni-qt-patched`
 3. Type in your terminal `cmake ./`
 4. And then `make`
 5. `sudo make install`
