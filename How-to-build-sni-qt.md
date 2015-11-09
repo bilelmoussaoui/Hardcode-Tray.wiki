@@ -4,7 +4,7 @@ If you're using an other distro, the best way to install the patched version of 
 * `cmake`
 * `build-essential`
 * `qt4-default`
-* `dbusmenu-qt` (`libdbusmen-qt-dev` package in Ubuntu)
+* `dbusmenu-qt` (`libdbusmenu-qt-dev` package in Ubuntu)
 
 ### How to install
 
