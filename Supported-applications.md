@@ -31,6 +31,7 @@ There's a complete list of the supported applications. If you use an other appli
 * Seafile
 * Sflphone
 * Skype
+* Slack
 * Spotify
 * Telegram
 * Tomahawk
