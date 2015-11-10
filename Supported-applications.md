@@ -26,6 +26,7 @@ There's a complete list of the supported applications. If you use an other appli
 * Pomodoro Indicator
 * Prime Indicator
 * Pushbullet Indicator
+* QElectroTech
 * RadioTray
 * ScreenCloud
 * Seafile
