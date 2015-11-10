@@ -42,6 +42,7 @@ There's a complete list of the supported applications. If you use an other appli
 * Xkbmod Indicator
 * yd-tools
 * Youtube Indicator
+* Yum Extender
 * Yum Extender(DNF)
 * Workrave
 
