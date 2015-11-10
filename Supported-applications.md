@@ -42,6 +42,7 @@ There's a complete list of the supported applications. If you use an other appli
 * Xkbmod Indicator
 * yd-tools
 * Youtube Indicator
+* Yum Extender(DNF)
 * Workrave
 
 You can fix [Viber](https://www.viber.com/) using [Viberwrapper-indicator](https://github.com/karas84/viberwrapper-indicator)
