@@ -21,6 +21,7 @@ There's a complete list of the supported applications. If you use an other appli
 * Keepassx
 * Megasync
 * Mumble
+* Museeq
 * My Weather Indicator
 * OwnCloud
 * Pomodoro Indicator
