@@ -35,6 +35,7 @@ There's a complete list of the supported applications. If you use an other appli
 * Skype
 * Slack
 * Spotify
+* Teamviewer 11
 * Telegram
 * Tomahawk
 * Touchpad Indicator
