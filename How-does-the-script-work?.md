@@ -2,8 +2,9 @@ The script detects your current icon theme, and the right icon size for the indi
 
 The only theme that covers almost every indicator that we support is Numix (right now), we suggest to give it a try.
 
-### Why installing `python3-cairosvg` 
-We use that to convert `svg` icons to `png` in case your theme has `svg` icons.
+### Why installing `python3-cairosvg` or `inkscape`
+We use that to convert `svg` icons to `png` in case your theme has `svg` icons. You can use the script without installing any one of them but only `svg` icons will be fixed.
+
 
 ### Why using `sudo`
 Almost all the application icons are stored in `/usr` or `/opt` that's why we need root permissions to modify those files.
