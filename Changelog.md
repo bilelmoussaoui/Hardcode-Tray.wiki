@@ -1,3 +1,8 @@
+### V2.3
+* Add Teamviewer 11 support
+* Fix Hexchat being fixed even if not installed
+* Add the possiblity to fix only svg icons 
+
 ### V2.2
 * Add Inkscape support
 * Add QElectroTech support
