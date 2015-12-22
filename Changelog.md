@@ -2,6 +2,7 @@
 * Add Teamviewer 11 support
 * Fix Hexchat icons being copied even if not installed
 * Add the possiblity to fix only svg icons 
+* Add Trimage support
 
 ### V2.2
 * Add Inkscape support
