@@ -39,6 +39,7 @@ There's a complete list of the supported applications. If you use an other appli
 * Telegram
 * Tomahawk
 * Touchpad Indicator
+* Trimage
 * Twitch Indicator
 * Variety
 * WizNote
