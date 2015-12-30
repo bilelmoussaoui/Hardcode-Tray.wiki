@@ -1,4 +1,4 @@
-If you're using an other distro, the best way to install the patched version of sni-qt is by building it from source code.
+If you're not using an Ubuntu based distro, the best way to install the patched version of sni-qt is by building it from source code.
 
 ### Dependencies
 * `cmake`
