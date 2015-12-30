@@ -3,7 +3,7 @@ If you're not using an Ubuntu based distro, the best way to install the patched 
 ### Dependencies
 * `cmake`
 * `build-essential`
-* `qt4-default`
+* `qt4-default` (`qt-devel` package in Fedora)
 * `dbusmenu-qt` (`libdbusmenu-qt-dev` package in Ubuntu)
 
 ### How to install
