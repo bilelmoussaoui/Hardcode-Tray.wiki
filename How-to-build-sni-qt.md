@@ -18,5 +18,6 @@ If you're not using an Ubuntu based distro, the best way to install the patched 
 5. And afterwards `make`
 6. `sudo make install`
 
+To build a 32 bits version of sni-qt, just follow the same steps and use `cmake -DCMAKE_CXX_FLAGS=-m32 -DCMAKE_SHARED_LINKER_FLAGS=-m32 ./` instead of `cmake ./`
 
 And voilá! You've built and installed the patched version of Sni-Qt, if you've any issue with that you can open a new issue [here](https://github.com/bil-elmoussaoui/Hardcode-Tray/issues).
