@@ -19,17 +19,19 @@ If you're not using an Debian based distro, the best way to install the patched 
 6. `sudo make install`
 
 In order to compile a 32 bits version of `sni-qt` you will need to install a 32 bits version of `qt4-default`, `dbusmenu-qt`and `gcc`.
+
 1. Clone the branch in a new folder `bzr branch lp:~cybre/elementary+/sni-qt-patched`
 2. Create a `build` folder using `mkdir build && cd ./build`
 3. Execute those commands one after an other to compile a 32 bits version of the code
-     ```bash
+     <pre>
      export CC="gcc -m32"
      export CXX="g++ -m32"
      export PKG_CONFIG_PATH=/usr/lib32/pkgconfig
      export CFLAGS="$(pkg-config --cflags QtCore) ${CFLAGS}"
      export CXXFLAGS="$(pkg-config --cflags QtCore) ${CXXFLAGS}"
-     ```
-4. Type in your terminal `cmake ../sni-qt-patched -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_BUILD_TYPE=Release -DQT_PLUGINS_DIR=/usr/lib32/qt/plugins` 
+     </pre>
+4. Type in your terminal 
+<pre>cmake ../sni-qt-patched -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_BUILD_TYPE=Release -DQT_PLUGINS_DIR=/usr/lib32/qt/plugins</pre> 
 5. `make && sudo make install`
 
 
