@@ -1,4 +1,4 @@
-If you're not using an Debian based distro, the best way to install the patched version of sni-qt is by building it from source code.
+If you're not using a Debian based distro, the best way to install the patched version of sni-qt is by building it from source code.
 
 ## Dependencies
 * `cmake`
