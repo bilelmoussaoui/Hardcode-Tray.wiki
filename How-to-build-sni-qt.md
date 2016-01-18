@@ -31,7 +31,7 @@ In order to compile a 32 bits version of `sni-qt` you will need to install a 32 
      export CXXFLAGS="$(pkg-config --cflags QtCore) ${CXXFLAGS}"
      </pre>
 4. Type in your terminal 
-<pre>cmake ../sni-qt-patched -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_BUILD_TYPE=Release -DQT_PLUGINS_DIR=/usr/lib32/qt/plugins</pre> 
+<pre>cmake ../ -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_BUILD_TYPE=Release -DQT_PLUGINS_DIR=/usr/lib32/qt/plugins</pre> 
 5. `make && sudo make install`
 
 
