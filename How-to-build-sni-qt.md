@@ -14,7 +14,7 @@ If you're not using a Debian based distro, the best way to install the patched v
 1. Install `bzr` 
 2. Clone the branch `bzr branch lp:~cybre/elementary+/sni-qt-patched`
 3. Use terminal to go the cloned directory `cd ./sni-qt-patched`
-4. Load the patched `patch -p1 < debian/patches/custom-icons-injection`
+4. Load the patch `patch -p1 < debian/patches/custom-icons-injection`
 5. Type in your terminal `cmake ./`
 6. And afterwards `make`
 7. `sudo make install`
