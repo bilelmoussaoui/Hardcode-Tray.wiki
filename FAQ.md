@@ -1,3 +1,4 @@
+### How does the script work?
 The script detects your current icon theme, and the right icon size for the indicator icons by detecting the current Desktop environment. The script reads the database file gets the correct theme icons and fixes your hardcoded icons.  
 
 The only theme that covers almost every indicator that we support is Numix (right now), we suggest to give it a try.
@@ -23,3 +24,6 @@ Open the application file in `database/applicationame`.
 If the corresponding icon line has more than one column, name the icon like the second column.
 If not name it like the original icon.
 Please follow [freedesktop.org standards](http://standards.freedesktop.org/icon-theme-spec/icon-theme-spec-latest.html)
+
+### Why Google Chrome/Chromium extensions are not supported ? 
+Sadly the user can't modify the content of the extensions folder, doing so mark the extension as corrupted.
