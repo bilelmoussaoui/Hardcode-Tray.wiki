@@ -1,54 +1,57 @@
 There's a complete list of the supported applications. If you use an other applications and it's not supported yet? [Report an issue](https://github.com/bil-elmoussaoui/Hardcode-Tray/issues) or create a pull-request
 
-* Bitcoin
-* Calendar Indicator
-* Catch Indicator
-* Chromium
-* China Weather indicator
-* Clementine
-* Cryptfolder Indicator
-* Dropbox
-* Flarget
-* Google Chrome
-* Google Music Manager
-* Google Tasks Indicator
-* Grive Tools
-* Hexchat
-* HP Printer
-* Ibus Anthy
-* Ibus Mozc
-* Indicator Weather
-* Keepassx
-* Megasync
-* Mint Update Manager	
-* Mumble
-* Museeq
-* My Weather Indicator
-* OwnCloud
-* Pomodoro Indicator
-* Prime Indicator
-* Pushbullet Indicator
-* QElectroTech
-* RadioTray
-* ScreenCloud
-* Seafile
-* Sflphone
-* Skype
-* Slack
-* Spotify
-* Teamviewer 11
-* Telegram
-* Tomahawk
-* Touchpad Indicator
-* Trimage
-* Twitch Indicator
-* Variety
-* WizNote
-* Xkbmod Indicator
-* yd-tools
-* Youtube Indicator
-* Yum Extender
-* Yum Extender(DNF)
-* Workrave
+
+| Application Name        | Upstream           |
+| ------------- |:-------------:|
+| Bitcoin | No status |
+| Calendar Indicator | No status |
+| Catch Indicator | No status |
+| Chromium | No status |
+| China Weather indicator | No status |
+| Clementine | No status |
+| Cryptfolder Indicator | No status |
+| Dropbox | No status |
+| Flarget | No status |
+| Google Chrome | No status |
+| Google Music Manager | No status |
+| Google Tasks Indicator | No status |
+| Grive Tools | No status |
+| Hexchat | No status |
+| HP Printer | No status |
+| Ibus Anthy | No status |
+| Ibus Mozc | No status |
+| Indicator Weather | No status |
+| Keepassx | No status |
+| Megasync | No status |
+| Mint Update Manager | [Fixed](https://github.com/linuxmint/mintupdate/pull/148) |
+| Mumble | No status |
+| Museeq | No status |
+| My Weather Indicator | No status |
+| OwnCloud | No status |
+| Pomodoro Indicator | No status |
+| Prime Indicator | No status |
+| Pushbullet Indicator | No status |
+| QElectroTech | No status |
+| RadioTray | No status |
+| ScreenCloud | No status |
+| Seafile | No status |
+| Sflphone | No status |
+| Skype | No status |
+| Slack | No status |
+| Spotify | No status |
+| Teamviewer 11 | No status |
+| Telegram | No status |
+| Tomahawk | No status |
+| Touchpad Indicator | No status |
+| Trimage | No status |
+| Twitch Indicator | No status |
+| Variety | No status |
+| WizNote | No status |
+| Xkbmod Indicator | No status |
+| yd-tools | No status |
+| Youtube Indicator | No status |
+| Yum Extender | No status |
+| Yum Extender(DNF) | No status |
+| Workrave | No status |
 
 You can fix [Viber](https://www.viber.com/) using [Viberwrapper-indicator](https://github.com/karas84/viberwrapper-indicator)
