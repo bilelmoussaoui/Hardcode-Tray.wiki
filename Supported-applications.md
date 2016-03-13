@@ -20,6 +20,7 @@ There's a complete list of the supported applications. If you use an other appli
 * Indicator Weather
 * Keepassx
 * Megasync
+* Mint Update Manager	
 * Mumble
 * Museeq
 * My Weather Indicator
