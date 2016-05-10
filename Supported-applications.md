@@ -42,7 +42,7 @@ There's a complete list of the supported applications. If you use an other appli
 | Spotify | No status |
 | Stremio | No status |
 | Teamviewer 11 | No status |
-| Telegram | No status |
+| Telegram | [Reported](https://github.com/telegramdesktop/tdesktop/issues/1908) |
 | Tomahawk | No status |
 | Touchpad Indicator | No status |
 | Trimage | No status |
