@@ -28,6 +28,7 @@ There's a complete list of the supported applications. If you use an other appli
 | Museeq | No status |
 | My Weather Indicator | No status |
 | OwnCloud | No status |
+| OverGrive | No status |
 | Pomodoro Indicator | No status |
 | Prime Indicator | No status |
 | Pushbullet Indicator | No status |
@@ -39,6 +40,7 @@ There's a complete list of the supported applications. If you use an other appli
 | Skype | No status |
 | Slack | No status |
 | Spotify | No status |
+| Stremio | No status |
 | Teamviewer 11 | No status |
 | Telegram | No status |
 | Tomahawk | No status |
