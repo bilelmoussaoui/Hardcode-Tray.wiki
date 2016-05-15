@@ -27,6 +27,7 @@ There's a complete list of the supported applications. If you use an other appli
 | Mumble | No status |
 | Museeq | No status |
 | My Weather Indicator | No status |
+| Nylas N1 | No status |
 | OwnCloud | No status |
 | OverGrive | No status |
 | Pomodoro Indicator | No status |
