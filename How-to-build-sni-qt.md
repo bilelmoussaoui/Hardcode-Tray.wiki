@@ -14,7 +14,7 @@ If you're not using a Debian based distro, the best way to install the patched v
 1. Install `bzr` 
 2. Clone the branch `bzr branch lp:~cybre/elementary+/sni-qt-patched`
 3. Use terminal to go the cloned directory `cd ./sni-qt-patched`
-4. Load the patch `patch -p1 < debian/patches/custom-icons-injection`
+4. Load the patch `patch -p1 -i < debian/patches/custom-icons-injection`
 5. Type in your terminal `cmake ./`
 6. And afterwards `make`
 7. `sudo make install`
@@ -22,7 +22,7 @@ If you're not using a Debian based distro, the best way to install the patched v
 In order to compile a 32 bits version of `sni-qt` you will need to install a 32 bits version of `qt4-default`, `dbusmenu-qt`and `gcc`.
 
 1. Clone the branch in a new folder `bzr branch lp:~cybre/elementary+/sni-qt-patched`
-2. Load the patch `cd sni-qt-patched && patch -p1 < debian/patches/custom-icons-injection`
+2. Load the patch `cd sni-qt-patched && patch -p1 -i < debian/patches/custom-icons-injection`
 3. Create a `build` folder using `mkdir build && cd ./build`
 4. Execute those commands one after an other to compile a 32 bits version of the code
      <pre>
