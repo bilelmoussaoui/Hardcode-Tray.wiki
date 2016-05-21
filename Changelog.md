@@ -1,3 +1,13 @@
+### v3.0
+* Possibility to fix one application #136 
+* Update chrome script #141 
+* Tray icons for Linux Mint Update Manager #142 
+* Whatsie support #147 
+* Support more electron apps #150 
+* Nylas N1 support #153 
+* Force icon theme #154 
+* Add the script to pip #155 
+
 ### V2.3
 * Add Teamviewer 11 support
 * Fix Hexchat icons being copied even if not installed
