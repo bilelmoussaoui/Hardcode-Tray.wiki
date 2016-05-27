@@ -10,6 +10,7 @@ There's a complete list of the supported applications. If you use an other appli
 | China Weather indicator | No status |
 | Clementine | No status |
 | Cryptfolder Indicator | No status |
+| Disper Indicator | No status |
 | Dropbox | No status |
 | Flarget | No status |
 | Google Chrome | No status |
