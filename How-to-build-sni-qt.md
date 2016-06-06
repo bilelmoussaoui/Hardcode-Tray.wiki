@@ -15,7 +15,7 @@ If you're not using a Debian based distro, the best way to install the patched v
           - `libdbusmenu-qt-dev` package in Ubuntu
           - `dbusmenu-qt-devel` package in Fedora 
           - `libdbusmenu-qt4` package in Arch
-          - `libdbusmenu-qt` package with flag "qt4" in Gentoo
+          - `libdbusmenu-qt` package with flag `qt4` in Gentoo
      - 32 bits
           - `lib32-libdbusmenu-qt` package in Arch
 
