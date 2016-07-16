@@ -56,8 +56,6 @@ with open("header.json", 'w') as fp:
 ```
 The hardest part is to read the `JSON` file and find out the keys of each icon.
  
-You can also extract the content of the `.asar` file using `asar` npm package. You can install it using `sudo npm install -g asar` and use `asar extract app.asar ./destfolder` to extract the content of the file to the destination folder.
-
 Once you've finished that, the latest part is to create a database file for your application with <br/>
 `files/images/files/stremio-small.png, stremio-tray, electron, app.asar`<br/>
 All you've to change are the first and second column. The first column with the full path to the icon with JSON keys and the second with the new icon name.
