@@ -3,8 +3,10 @@ There's a complete list of the supported applications. If you use an other appli
 
 | Application Name        | Upstream           |
 | ------------- |:-------------:|
+| Anatine | No status |
 | Bitcoin | No status |
 | Calendar Indicator | No status |
+| Caprine | No status |
 | Catch Indicator | No status |
 | Chromium | No status |
 | China Weather indicator | No status |
