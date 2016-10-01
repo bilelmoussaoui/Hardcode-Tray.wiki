@@ -38,6 +38,7 @@ There's a complete list of the supported applications. If you use an other appli
 | Pushbullet Indicator | No status |
 | QElectroTech | No status |
 | RadioTray | No status |
+| Rambox | No status |
 | ScreenCloud | No status |
 | Seafile | No status |
 | Sflphone | No status |
