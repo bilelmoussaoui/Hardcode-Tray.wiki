@@ -30,6 +30,7 @@ There's a complete list of the supported applications. If you use an other appli
 | Mumble | No status |
 | Museeq | No status |
 | My Weather Indicator | No status |
+| No Machine | No status |
 | Nylas N1 | No status |
 | OwnCloud | No status |
 | OverGrive | No status |
@@ -59,6 +60,7 @@ There's a complete list of the supported applications. If you use an other appli
 | Youtube Indicator | No status |
 | Yum Extender | No status |
 | Yum Extender(DNF) | No status |
+| Wire | No status |
 | Whatsie | [Reported](https://github.com/Aluxian/Whatsie/issues/109) |
 | Workrave | No status |
 
