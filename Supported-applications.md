@@ -12,13 +12,16 @@ There's a complete list of the supported applications. If you use an other appli
 | China Weather indicator | No status |
 | Clementine | No status |
 | Cryptfolder Indicator | No status |
+| Discord | No status |
 | Disper Indicator | No status |
 | Dropbox | No status |
 | Flarget | No status |
+| Franz | No status |
 | Google Chrome | No status |
 | Google Music Manager | No status |
 | Google Tasks Indicator | No status |
 | Grive Tools | No status |
+| Guake | No status |
 | Hexchat | No status |
 | HP Printer | No status |
 | Ibus Anthy | No status |
@@ -26,6 +29,7 @@ There's a complete list of the supported applications. If you use an other appli
 | Indicator Weather | No status |
 | Keepassx | No status |
 | Megasync | No status |
+| Messenger | No status |
 | Mint Update Manager | [Fixed](https://github.com/linuxmint/mintupdate/pull/148) |
 | Mumble | No status |
 | Museeq | No status |
@@ -54,14 +58,15 @@ There's a complete list of the supported applications. If you use an other appli
 | Trimage | No status |
 | Twitch Indicator | No status |
 | Variety | No status |
-| WizNote | No status |
 | Xkbmod Indicator | No status |
+| Whatsie | [Reported](https://github.com/Aluxian/Whatsie/issues/109) |
+| Wire | No status |
+| WizNote | No status |
+| Workrave | No status |
 | yd-tools | No status |
 | Youtube Indicator | No status |
 | Yum Extender | No status |
 | Yum Extender(DNF) | No status |
-| Wire | No status |
-| Whatsie | [Reported](https://github.com/Aluxian/Whatsie/issues/109) |
-| Workrave | No status |
+
 
 You can fix [Viber](https://www.viber.com/) using [Viberwrapper-indicator](https://github.com/karas84/viberwrapper-indicator)
