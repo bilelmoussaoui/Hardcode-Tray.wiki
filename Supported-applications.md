@@ -58,11 +58,11 @@ There's a complete list of the supported applications. If you use an other appli
 | Trimage | No status |
 | Twitch Indicator | No status |
 | Variety | No status |
-| Xkbmod Indicator | No status |
 | Whatsie | [Reported](https://github.com/Aluxian/Whatsie/issues/109) |
 | Wire | No status |
 | WizNote | No status |
 | Workrave | No status |
+| Xkbmod Indicator | No status |
 | yd-tools | No status |
 | Youtube Indicator | No status |
 | Yum Extender | No status |
