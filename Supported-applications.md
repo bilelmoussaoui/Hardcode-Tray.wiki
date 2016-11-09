@@ -49,6 +49,7 @@ There's a complete list of the supported applications. If you use an other appli
 | Sflphone | No status |
 | Skype | No status |
 | Slack | No status |
+| Solaar | No status |
 | Spotify | No status |
 | Stremio | No status |
 | Teamviewer 11 | No status |
