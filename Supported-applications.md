@@ -41,6 +41,7 @@ There's a complete list of the supported applications. If you use an other appli
 | Pomodoro Indicator | No status |
 | Prime Indicator | No status |
 | Pushbullet Indicator | No status |
+| RescueTime | No status |
 | QElectroTech | No status |
 | RadioTray | No status |
 | Rambox | No status |
