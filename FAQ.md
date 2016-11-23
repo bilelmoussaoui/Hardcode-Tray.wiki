@@ -36,9 +36,6 @@ sudo -E python3 ./script.py
 ```
 You can't run `hardcode-tray` as this will execute the latest stable version on your system. 
 
-### Who maintains the PPA of the patched version of `sni-qt`
-[Stefan Ric](https://github.com/cybre), a guy from elementaryPlus 
-
 ### How to support an application in your theme
 Open the application file in `database/applicationame`. 
 If the corresponding icon line has more than one column, name the icon like the second column.
