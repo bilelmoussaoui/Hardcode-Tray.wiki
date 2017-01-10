@@ -20,14 +20,18 @@ There's a complete list of the supported applications. If you use an other appli
 | Google Chrome | No status |
 | Google Music Manager | No status |
 | Google Tasks Indicator | No status |
+| Google Play Music Desktop Player | No status |
 | Grive Tools | No status |
 | Guake | No status |
+| Hangouts | No status |
+| Harmony | No status |
 | Hexchat | No status |
 | HP Printer | No status |
 | Ibus Anthy | No status |
 | Ibus Mozc | No status |
 | Indicator Weather | No status |
 | Keepassx | No status |
+| Lyricfier | No status |
 | Megasync | No status |
 | Messenger | No status |
 | Mint Update Manager | [Fixed](https://github.com/linuxmint/mintupdate/pull/148) |
@@ -36,8 +40,8 @@ There's a complete list of the supported applications. If you use an other appli
 | My Weather Indicator | No status |
 | No Machine | No status |
 | Nylas N1 | No status |
-| OwnCloud | No status |
 | OverGrive | No status |
+| OwnCloud | No status |
 | Pomodoro Indicator | No status |
 | Prime Indicator | No status |
 | Pushbullet Indicator | No status |
@@ -51,7 +55,8 @@ There's a complete list of the supported applications. If you use an other appli
 | Skype | No status |
 | Slack | No status |
 | Solaar | No status |
-| Spotify | No status |
+| Spotify | No status | 
+| Spotify Web Player| No status |
 | Steam | No status |
 | Stremio | No status |
 | Teamviewer 11 | No status |
@@ -61,11 +66,14 @@ There's a complete list of the supported applications. If you use an other appli
 | Trimage | No status |
 | Twitch Indicator | No status |
 | Variety | No status |
+| WeChat | No status |
+| WhatsApp Desktop | No status |
 | Whatsie | [Reported](https://github.com/Aluxian/Whatsie/issues/109) |
 | Wire | No status |
 | WizNote | No status |
 | Workrave | No status |
 | Xkbmod Indicator | No status |
+| Yakyak | No status |
 | yd-tools | No status |
 | Youtube Indicator | No status |
 | Yum Extender | No status |
