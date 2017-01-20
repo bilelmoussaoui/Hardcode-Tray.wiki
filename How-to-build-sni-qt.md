@@ -5,12 +5,14 @@ If you're not using a Debian based distro, the best way to install the patched v
 * `gcc`
      - 32 bits
           - `gcc-multilib` package in Arch
+          - `gcc-multilib` package in Ubuntu
 * `qt4-default` 
      - 64 bits
           - `libqt4-dev` in Ubuntu
           - `qt-devel` package in Fedora
      - 32 bits
           - `lib32-qt4` package in Arch
+          - `libqt4-dev:i386` package in Ubuntu
 * `dbusmenu-qt` <br />
      - 64 bits
           - `libdbusmenu-qt-dev` package in Ubuntu
@@ -19,6 +21,7 @@ If you're not using a Debian based distro, the best way to install the patched v
           - `libdbusmenu-qt` package with flag `qt4` in Gentoo
      - 32 bits
           - `lib32-libdbusmenu-qt` package in Arch
+          - `libdbusmenu-qt-dev:i386` package in Ubuntu
 
 
 ## How to build
