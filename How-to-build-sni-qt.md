@@ -7,6 +7,7 @@ If you're not using a Debian based distro, the best way to install the patched v
           - `gcc-multilib` package in Arch
 * `qt4-default` 
      - 64 bits
+          - `libqt4-dev` in Ubuntu
           - `qt-devel` package in Fedora
      - 32 bits
           - `lib32-qt4` package in Arch
