@@ -25,43 +25,14 @@ If you're not using a Debian based distro, the best way to install the patched v
 
 
 ## How to build
-1. Install `bzr` 
-2. Clone the branch <br/>
-     `bzr branch lp:sni-qt`
+1. Install `git` 
+2. Clone our modified version of sni-qt <br/>
+     `git clone https://github.com/bil-elmoussaoui/sni-qt`
 3. Use terminal to go the cloned directory  <br/>
      `cd ./sni-qt`
-4. Save the content of the patch file as `patches/custom-icons-injection`
-     ```cpp
---- sni-qt-0.2.6.orig/src/iconcache.cpp
-+++ sni-qt-0.2.6/src/iconcache.cpp
-@@ -145,7 +145,19 @@
- 
-     QDir dir(m_themePath);
-     Q_FOREACH(const QSize& size, sizes) {
--        QPixmap pix = icon.pixmap(size);
-+        QPixmap pix;
-+        QStringList parts = key.split("_");
-+        QString homedirname = QDir::homePath();
-+        QString injectionIconFilename = QString(homedirname + "/.local/share/sni-qt/icons/%1/%2.png").arg(parts[0], parts[2]);
-+        QString injectionIconFilename2 = QString(homedirname + "/.local/share/sni-qt/icons/%1.png").arg(parts[2]);
-+
-+        if (QFile::exists(injectionIconFilename))
-+            pix = QPixmap(injectionIconFilename);
-+        else if (QFile::exists(injectionIconFilename2))
-+            pix = QPixmap(injectionIconFilename2);
-+        else
-+            pix = icon.pixmap(size);
-+
-         QString dirName = QString("hicolor/%1x%1/apps").arg(size.width());
-         if (!dir.exists(dirName)) {
-             if (!dir.mkpath(dirName)) {
-
-     ```
-5. Load the patch  <br/>
-     `patch -p1 -i patches/custom-icons-injection`
-6. Create a `build` folder using  <br/>
+3. Create a `build` folder using  <br/>
      `mkdir build && cd ./build`
-7. 
+4. 
     - 64bits:
      1. Type in your terminal  <br/>
      `cmake -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_BUILD_TYPE=Release ../`
