@@ -80,4 +80,4 @@ There's a complete list of the supported applications. If you use an other appli
 | Yum Extender(DNF) | No status |
 
 
-You can fix [Viber](https://www.viber.com/) using [Viberwrapper-indicator](https://github.com/karas84/viberwrapper-indicator)
+You can fix [Viber](https://www.viber.com/) using [Viberwrapper-indicator](https://github.com/karas84/viberwrapper-indicator). As this version of Viberwrapper-indicator doesn't work with newer versions of Linux desktops/Viber, we have got an open issue to fix those issues and update the script to Gtk3/Python3.
