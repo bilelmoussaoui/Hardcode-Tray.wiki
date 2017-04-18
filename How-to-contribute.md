@@ -52,9 +52,11 @@ Here's an example
 **2. Qt applications** <br>
 
 - _How do Qt indicators works?_
+
    Qt applications use the `/tmp` folder to store the icons, and the icons are automatically removed once the application is closed. This makes changing those icons impossible as the folders have a different name whenever you restart the application. That's why we use the patched version of `sni-qt`, this patched version allows us to store the icons that are in `/tmp` in `$HOME/.local/share/sni-qt/icons`.
 
 - _What should I add to the database file?_
+
    Each application folder in `/tmp` has a name like `sni-qt_x-y-z` the y,z changes whenever you restart the application, the x is the folder name that we need to create in `$HOME/.local/share/sni-qt/icons`. Inside this folder `/tmp/sni-qt_x-y-z/icons/hicolor/24x24/apps` you will find the icons. Each icon has a name like `x-w-icon_name.png` the x is the same as in the folder name, the w changes whenever the application restarts and the icon_name is the icon that you should add in `$HOME/.local/share/icons/x/icon_name.png`
 
    If the database file has a different name than `x`, the Sni-Qt prefix should have x as a value. Otherwise, you can keep it empty.
