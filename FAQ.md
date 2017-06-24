@@ -19,23 +19,6 @@ Qt indicators are impossible to theme without using this patched version. As the
 ### Default theme is not correctly detected?
 It's a known issue with XFCE and KDE. The default icon theme is stored by default on `org.gnome.desktop.interface icon-theme`. Some KDE/XFCE applications used to customize your desktop environment does not modify this value. You can either change it using `org.gnome.desktop.interface icon-theme "icon-theme"` or use  `--theme icon-theme` in order to force Hardcode-Tray to use the other icon theme, where "icon-theme" is the current icon theme you're using. 
 
-### How to use git version?
-In order to use Git version and be able to fix the latest supported application.
-
-1 - Clone the repository
-```bash
-git clone https://github.com/bil-elmoussaoui/Hardcode-Tray
-```
-2 - Go to the cloned directory 
-```bash
-cd ./Hardcode-Tray
-```
-3 - Execute the script 
-```bash
-sudo -E python3 ./script.py
-```
-You can't run `hardcode-tray` as this will execute the latest stable version on your system. 
-
 ### How to support an application in your theme
 Open the application file in `database/applicationame.json` > `icons`. If there's a `theme` key, this icon name should be used. If not you should provide all the icons in `icons` key.
 Please follow [freedesktop.org standards](http://standards.freedesktop.org/icon-theme-spec/icon-theme-spec-latest.html)
