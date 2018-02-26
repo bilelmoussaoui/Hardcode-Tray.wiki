@@ -32,6 +32,7 @@ There's a complete list of the supported applications. If you use an other appli
 | Indicator Weather | No status |
 | Keepassx | No status |
 | Lyricfier | No status |
+| Mailspring | No status |
 | Megasync | No status |
 | Messenger | No status |
 | Mint Update Manager | [Fixed](https://github.com/linuxmint/mintupdate/pull/148) |
