@@ -5,8 +5,7 @@ You see an unthemed icon in your tray? Just open an issue report and let us know
 
 ### Second step: Create the application database file 
 
-<p style="text-align: justify;">The database file has the format of a JSON file.</p>
-Here's an example 
+The database file has the format of a JSON file. The contents of [`bitcoin.json`](https://github.com/bilelmoussaoui/Hardcode-Tray/blob/master/data/database/bitcoin.json) below provide a good example:
 
 ```javascript
 {
@@ -62,7 +61,7 @@ Here's an example
    If the database file has a different name than `x`, the Sni-Qt prefix should have x as a value. Otherwise, you can keep it empty.
 
    PS: you can only use png icons.
-   See the `bitcoin.json` example
+   See the [`bitcoin.json`](https://github.com/bilelmoussaoui/Hardcode-Tray/blob/master/data/database/bitcoin.json) example
 
 
 **3. Electron applications**
@@ -103,11 +102,11 @@ with open("header.json", 'w') as fp:
 ```
 The hardest part is to read the `JSON` file and find out the keys of each icon.
  
-See [`stremio.json`](https://github.com/bil-elmoussaoui/Hardcode-Tray/blob/master/database/stremio.json) example
+See [`stremio.json`](https://github.com/bilelmoussaoui/Hardcode-Tray/blob/master/data/database/stremio.json) example
 
 **4.  Special application**
 Some applications like Spotify, Google Chrome or Chromium have icons hard coded in a zip folder or a binary file. You can fix those icons by creating a script that will handle the pack, copy, unpack part. You can take a look at Spotify script to have an idea how that works.
-For example : [`spotify.json`](https://github.com/bil-elmoussaoui/Hardcode-Tray/blob/master/database/spotify.json)
+For example : [`spotify.json`](https://github.com/bilelmoussaoui/Hardcode-Tray/blob/master/data/database/spotify.json)
 
 ### Last step: Create a pull request
 
