@@ -1,18 +1,20 @@
 There's a complete list of the supported applications. If you use an other applications and it's not supported yet? [Report an issue](https://github.com/bil-elmoussaoui/Hardcode-Tray/issues) or create a pull-request
 
 
-| Application Name        | Upstream           |
-| ------------- |:-------------:|
-| Anatine | No status |
-| Bitcoin | No status |
-| Calendar Indicator | No status |
-| Caprine | No status |
-| Catch Indicator | No status |
-| Chromium | No status |
-| China Weather indicator | No status |
-| Clementine | No status |
-| Cryptfolder Indicator | No status |
-| Discord | No status |
+| Application Name                                     | Upstream                                                        |
+| ---------------------------------------------------- |:---------------------------------------------------------------:|
+| [Anatine](https://github.com/sindresorhus/anatine)   | [Abandoned](https://github.com/sindresorhus/anatine#deprecated) |
+| [Ao](https://klaussinani.github.io/ao)               | Not forwarded                                                   |
+| [Bitcoin Core](https://bitcoin.org/en/bitcoin-core/) | No status                                                       |
+| [Bitwarden](https://bitwarden.com/)                  | [No Response](https://github.com/bitwarden/desktop/issues/251)  |
+| [Calendar Indicator](https://launchpad.net/calendar-indicator) | Abandoned                                             |
+| [Caprine](https://sindresorhus.com/caprine)          | Not Forwarded                                                   |
+| [Catch Indicator](https://launchpad.net/~noobslab/+archive/ubuntu/indicators/+packages) | Abandoned                    |
+| [China Weather indicator](https://launchpad.net/indicator-china-weather) | No status                                   |
+| [Chromium](https://www.chromium.org/Home)            | No status                                                       |
+| [Cisco AnyConnect](https://software.cisco.com/download/home/283000185) | No status                                     |
+| [CryptFolder Indicator](https://github.com/atareao/cryptfolder-indicator) | No status                                  |
+| Discord [Stable](https://discordapp.com/) / [PTB](https://discordapp.com/download) / [Canary](https://canary.discordapp.com/)                        | No status                                                      |
 | Disper Indicator | No status |
 | Dropbox | No status |
 | Flarget | No status |
